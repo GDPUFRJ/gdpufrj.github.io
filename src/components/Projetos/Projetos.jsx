@@ -38,57 +38,55 @@ const Projetos = ({ games }) => {
   }
 
   return (
-    <main className={styles.home}>
-      <section className={styles.content}>
-        <div className={styles.intro}>
-          <h1>Projetos</h1>
+    <>
+      <div className={styles.intro}>
+        <h1>Projetos</h1>
 
-          <p>
-            Todos os projetos da GDP estão hospedados no Itch.io e os
-            organizamos aqui em categorias para facilitar a busca. Algumas
-            categorias também são compostas por jogos feitos por pessoas de fora
-            da GDP, no caso de participantes de eventos e processos seletivos.
-          </p>
+        <p>
+          Todos os projetos da GDP estão hospedados no Itch.io e os
+          organizamos aqui em categorias para facilitar a busca. Algumas
+          categorias também são compostas por jogos feitos por pessoas de fora
+          da GDP, no caso de participantes de eventos e processos seletivos.
+        </p>
+      </div>
+
+      <section className={styles.projects_section}>
+        <div className={styles.category_selection}>
+          <button className={category === "Todos" ? styles.activeCategory : ""} onClick={() => selectCategory("Todos")}>Todos</button>
+
+          <button className={category === "Internos" ? styles.activeCategory : ""} onClick={() => selectCategory("Internos")}>Internos</button>
+
+          <button className={category === "Periódicos" ? styles.activeCategory : ""} onClick={() => selectCategory("Periódicos")}>
+            Periódicos
+          </button>
+
+          <button className={category === "Jams" ? styles.activeCategory : ""} onClick={() => selectCategory("Jams")}>Jams</button>
+
+          <button className={category === "Especiais" ? styles.activeCategory : ""} onClick={() => selectCategory("Especiais")}>
+            Especiais
+          </button>
+
+          <button className={category === "Externos" ? styles.activeCategory : ""} onClick={() => selectCategory("Externos")}>Externos</button>
+
+          <button className={category === "Eventos" ? styles.activeCategory : ""} onClick={() => selectCategory("Eventos")}>
+            Eventos da GDP
+          </button>
+
+          <button className={category === "PS" ? styles.activeCategory : ""} onClick={() => selectCategory("PS")}>
+            Processos Seletivos
+          </button>
         </div>
 
-        <section className={styles.projects_section}>
-          <div className={styles.category_selection}>
-            <button className={category === "Todos" ? styles.activeCategory : ""} onClick={() => selectCategory("Todos")}>Todos</button>
+        <p className={styles.explication}>
+          {explication}
+        </p>
 
-            <button className={category === "Internos" ? styles.activeCategory : ""} onClick={() => selectCategory("Internos")}>Internos</button>
-
-            <button className={category === "Periódicos" ? styles.activeCategory : ""} onClick={() => selectCategory("Periódicos")}>
-              Periódicos
-            </button>
-
-            <button className={category === "Jams" ? styles.activeCategory : ""} onClick={() => selectCategory("Jams")}>Jams</button>
-
-            <button className={category === "Especiais" ? styles.activeCategory : ""} onClick={() => selectCategory("Especiais")}>
-              Especiais
-            </button>
-
-            <button className={category === "Externos" ? styles.activeCategory : ""} onClick={() => selectCategory("Externos")}>Externos</button>
-
-            <button className={category === "Eventos" ? styles.activeCategory : ""} onClick={() => selectCategory("Eventos")}>
-              Eventos da GDP
-            </button>
-
-            <button className={category === "PS" ? styles.activeCategory : ""} onClick={() => selectCategory("PS")}>
-              Processos Seletivos
-            </button>
-          </div>
-
-          <p className={styles.explication}>
-            {explication}
-          </p>
-
-          <GamesList
-            games={games}
-            category={category}
-          />
-        </section>
+        <GamesList
+          games={games}
+          category={category}
+        />
       </section>
-    </main>
+    </>
   );
 };
 

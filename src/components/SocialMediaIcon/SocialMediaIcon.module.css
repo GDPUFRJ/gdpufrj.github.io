@@ -1,8 +1,8 @@
-a {
+.social_media_icon {
     display: flex;
     transition: transform 0.2s ease;
 }
 
-a:hover {
+.social_media_icon:hover {
     transform: scale(1.15);
 }

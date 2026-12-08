@@ -83,80 +83,78 @@ const managementCard = [
 
 const Home = () => {
   return (
-    <main className={styles.home}>
-      <section className={styles.content}>
-        <div className={styles.intro}>
-          <img
-            src={gdpLogo}
-            alt="Logo do Grupo de Desenvolvimento de Jogos Eletrônicos da UFRJ"
-            className={styles.logo}
-          />
+    <>
+      <div className={styles.intro}>
+        <img
+          src={gdpLogo}
+          alt="Logo do Grupo de Desenvolvimento de Jogos Eletrônicos da UFRJ"
+          className={styles.logo}
+        />
 
-          <div className={styles.text_container}>
-            <h1>GDP UFRJ</h1>
+        <div className={styles.text_container}>
+          <h1>GDP UFRJ</h1>
 
-            <h2>Grupo de Desenvolvimento de Jogos Eletrônicos</h2>
+          <h2>Grupo de Desenvolvimento de Jogos Eletrônicos</h2>
 
-            <p>
-              Fundado em 2007, o Grupo de Desenvolvimento de Jogos Eletrônicos
-              da UFRJ reúne estudantes interessados na criação e no
-              desenvolvimento de jogos digitais.
-            </p>
+          <p>
+            Fundado em 2007, o Grupo de Desenvolvimento de Jogos Eletrônicos
+            da UFRJ reúne estudantes interessados na criação e no
+            desenvolvimento de jogos digitais.
+          </p>
 
-            <p>
-              Ao longo dos anos, a GDP passou por diferentes projetos e
-              experiências, mantendo como propósito o aprendizado, a colaboração
-              e a paixão por criar.
-            </p>
-          </div>
+          <p>
+            Ao longo dos anos, a GDP passou por diferentes projetos e
+            experiências, mantendo como propósito o aprendizado, a colaboração
+            e a paixão por criar.
+          </p>
         </div>
+      </div>
 
-        <section className={styles.section_info}>
-          <h2>Áreas de Atuação</h2>
+      <section className={styles.section_info}>
+        <h2>Áreas de Atuação</h2>
 
-          <p>
-            Dentro da GDP, integrantes se juntam em grupos (entre 8 a 12
-            pessoas) para poder trabalhar num projeto de jogo e cada integrante
-            assume um cargo dentro da equipe para tornar o jogo uma realidade.
-          </p>
+        <p>
+          Dentro da GDP, integrantes se juntam em grupos (entre 8 a 12
+          pessoas) para poder trabalhar num projeto de jogo e cada integrante
+          assume um cargo dentro da equipe para tornar o jogo uma realidade.
+        </p>
 
-          <ul className={styles.areas}>
-            {areaCards.map((card) => (
-              <li key={card.name}>
-                
-                <img src={card.image} alt={`Área de atuação: ${card.name}`} />
-                <div className={styles.area_card}>
-                  <h2 className={card.color}>{card.name}</h2>
-                  <p>{card.text}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className={styles.section_info}>
-          <h2>Gestões e Setores</h2>
-
-          <p>
-            Para manter o funcionamento da GDP, nossa estrutura possui 2 gestões
-            principais que se encarregam da maior parte da administração interna
-            e 2 setores para auxiliar nas demais funções e atividades externas.
-          </p>
-
-          <ul className={styles.management_section}>
-            {managementCard.map((card) => (
-              <li key={card.name} className={styles.management_card}>
-                <img src={card.image} alt={`Logo ${card.name}`} />
-                <div className={styles.management_info}>
-                  <h2>{card.name}</h2>
-                  <p>{card.text}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <ul className={styles.areas}>
+          {areaCards.map((card) => (
+            <li key={card.name}>
+              
+              <img src={card.image} alt={`Área de atuação: ${card.name}`} />
+              <div className={styles.area_card}>
+                <h2 className={card.color}>{card.name}</h2>
+                <p>{card.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
-    </main>
+
+      <section className={styles.section_info}>
+        <h2>Gestões e Setores</h2>
+
+        <p>
+          Para manter o funcionamento da GDP, nossa estrutura possui 2 gestões
+          principais que se encarregam da maior parte da administração interna
+          e 2 setores para auxiliar nas demais funções e atividades externas.
+        </p>
+
+        <ul className={styles.management_section}>
+          {managementCard.map((card) => (
+            <li key={card.name} className={styles.management_card}>
+              <img src={card.image} alt={`Logo ${card.name}`} />
+              <div className={styles.management_info}>
+                <h2>{card.name}</h2>
+                <p>{card.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   );
 };
 

@@ -87,40 +87,38 @@ const estudioCards = [
 
 const Estudios = () => {
   return (
-    <main className={styles.home}>
-      <section className={styles.content}>
-        <div className={styles.intro}>
-          <h1>Estúdios</h1>
+    <>
+    <div className={styles.intro}>
+        <h1>Estúdios</h1>
 
-          <p>
-            Ao longo dos anos, integrantes da GDP UFRJ se juntaram e levaram seu trabalho em equipe do
-            ambiente acadêmico para o ambiente profissional e, em conjunto com outros membros, montaram seus próprios estúdios de jogos.
-          </p>
+        <p>
+        Ao longo dos anos, integrantes da GDP UFRJ se juntaram e levaram seu trabalho em equipe do
+        ambiente acadêmico para o ambiente profissional e, em conjunto com outros membros, montaram seus próprios estúdios de jogos.
+        </p>
 
-        </div>
+    </div>
 
-        <section className={styles.estudios_section}>
-            {estudioCards.map((card) => (
-              <div className={styles.estudios_card}>
-                <img src={card.logo} alt={`Logo ${card.name}`} className={styles.estudios_card_logo}/>
-                <div className={styles.estudios_card_info}>
-                    <h2>{card.name}</h2>
-                    <div className={styles.social_media_container}>
-                        <ul>
-                        {card.redes.map((social) => (
-                            <li key={social.name}>
-                                <SocialMediaIcon social={social.name} url={social.url} name={card.name} isDark={true}/>
-                            </li>
-                        ))}
-                        </ul>
-                    </div>
+    <section className={styles.estudios_section}>
+        {estudioCards.map((card) => (
+            <div className={styles.estudios_card}>
+            <img src={card.logo} alt={`Logo ${card.name}`} className={styles.estudios_card_logo}/>
+            <div className={styles.estudios_card_info}>
+                <h2>{card.name}</h2>
+                <div className={styles.social_media_container}>
+                    <ul>
+                    {card.redes.map((social) => (
+                        <li key={social.name}>
+                            <SocialMediaIcon social={social.name} url={social.url} name={card.name} isDark={true}/>
+                        </li>
+                    ))}
+                    </ul>
                 </div>
-              </div>
-            ))}
-          
-        </section>
-      </section>
-    </main>
+            </div>
+            </div>
+        ))}
+        
+    </section>
+    </>
   );
 };
 

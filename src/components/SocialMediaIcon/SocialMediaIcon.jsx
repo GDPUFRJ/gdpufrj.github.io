@@ -23,6 +23,7 @@ const socialMediaLogos = new Map([
 const SocialMediaIcon = ({social, url, name, isDark}) => {
     return (
     <a
+        className={styles.social_media_icon}
         href={url}
         aria-label={`${social} - ${name}`}
         target="_blank"
