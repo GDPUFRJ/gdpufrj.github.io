@@ -161,6 +161,19 @@
 @media (max-width: 730px) {
     .areas {
         grid-template-columns: 1fr;
-        padding: 1rem 4rem;
+    }
+
+    .area_card{
+        padding-top: 2.5rem;
+    }
+}
+
+@media (max-width: 590px) {
+    .management_card {
+        flex-direction: column;
+    }
+
+    .management_info {
+        text-align: center;
     }
 }
