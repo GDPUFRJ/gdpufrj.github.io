@@ -6,11 +6,7 @@ import verbenaLogo from "../../assets/estudios/Verbena.png"
 import cottoncatLogo from "../../assets/estudios/CottonCat.png"
 import hexfrogLogo from "../../assets/estudios/HexFrog.png"
 
-import itchioLogo from "../../assets/redes/itchio.svg";
-import instagramLogo from "../../assets/redes/instagram.svg";
-import websiteLogo from "../../assets/redes/website.svg";
-import steamLogo from "../../assets/redes/steam.svg";
-import tiktokLogo from "../../assets/redes/tiktok.svg";
+import SocialMediaIcon from "../SocialMediaIcon/SocialMediaIcon";
 
 const estudioCards = [
     {
@@ -19,17 +15,14 @@ const estudioCards = [
         redes: [
             {
                 name: "Website",
-                logo: websiteLogo,
                 url: "https://www.odustudios.com.br"
             },
             {
                 name: "Steam",
-                logo: steamLogo,
                 url: "https://store.steampowered.com/curator/45613930"
             },
             {
                 name: "Instagram",
-                logo: instagramLogo,
                 url: "https://www.instagram.com/odustudios"
             }
         ] 
@@ -40,17 +33,14 @@ const estudioCards = [
         redes: [
             {
                 name: "Website",
-                logo: websiteLogo,
                 url: "https://garoastudios.com/"
             },
             {
                 name: "Steam",
-                logo: steamLogo,
                 url: "https://store.steampowered.com/publisher/garoastudios"
             },
             {
                 name: "Instagram",
-                logo: instagramLogo,
                 url: "https://www.instagram.com/garoastudios"
             }
         ] 
@@ -61,12 +51,10 @@ const estudioCards = [
         redes: [
             {
                 name: "Itch.io",
-                logo: itchioLogo,
                 url: "https://verbenastudio.itch.io/"
             },
             {
                 name: "Instagram",
-                logo: instagramLogo,
                 url: "https://www.instagram.com/verbenagamestudio/"
             }
         ] 
@@ -77,12 +65,10 @@ const estudioCards = [
         redes: [
             {
                 name: "Itch.io",
-                logo: itchioLogo,
                 url: "https://cottoncatstudios.itch.io/"
             },
             {
                 name: "Tiktok",
-                logo: tiktokLogo,
                 url: "https://www.tiktok.com/@cottoncatstudios"
             }
         ] 
@@ -93,7 +79,6 @@ const estudioCards = [
         redes: [
             {
                 name: "Itch.io",
-                logo: itchioLogo,
                 url: "https://hexfroggames.itch.io/"
             }
         ] 
@@ -124,14 +109,7 @@ const Estudios = () => {
                         <ul>
                         {card.redes.map((social) => (
                             <li key={social.name}>
-                            <a
-                                href={social.url}
-                                aria-label={`${social.name} - ${card.name}`}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <img className="svg_dark" src={social.logo} alt={`Logo ${social.name}`} width={50} height={50} />
-                            </a>
+                                <SocialMediaIcon social={social.name} url={social.url} name={card.name} isDark={true}/>
                             </li>
                         ))}
                         </ul>
