@@ -76,15 +76,6 @@
     gap: 1rem;
 }
 
-.social_media_container ul a {
-    display: flex;
-    transition: transform 0.2s ease;
-}
-
-.social_media_container ul a:hover {
-    transform: scale(1.15);
-}
-
 @media (max-width: 1200px) {
     .intro {
         flex-direction: column;

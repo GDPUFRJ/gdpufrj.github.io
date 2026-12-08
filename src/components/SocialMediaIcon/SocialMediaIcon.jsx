@@ -1,3 +1,5 @@
+import styles from "./SocialMediaIcon.module.css";
+
 import itchioLogo from "../../assets/redes/itchio.svg";
 import instagramLogo from "../../assets/redes/instagram.svg";
 import websiteLogo from "../../assets/redes/website.svg";

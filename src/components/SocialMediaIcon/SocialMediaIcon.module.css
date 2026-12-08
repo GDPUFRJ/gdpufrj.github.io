@@ -1,0 +1,8 @@
+a {
+    display: flex;
+    transition: transform 0.2s ease;
+}
+
+a:hover {
+    transform: scale(1.15);
+}
