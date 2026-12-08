@@ -1,0 +1,8 @@
+.social_media_icon {
+    display: flex;
+    transition: transform 0.2s ease;
+}
+
+.social_media_icon:hover {
+    transform: scale(1.15);
+}

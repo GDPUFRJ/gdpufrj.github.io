@@ -6,3 +6,19 @@
     background-image: url("./assets/background-verde-bolinhas.png");
     background-repeat: repeat;
 }
+
+.main {
+    padding: 0 clamp(2rem, 8vw, 12rem) 0;
+}
+
+.content {
+    background-color: var(--LIGHT-Background-Color);
+    border-radius: 3rem 3rem 0 0;
+    padding: 2.5rem clamp(2rem, 6vw, 10rem) 2rem;
+}
+
+@media (max-width: 730px) {
+    .main {
+        padding: 0;
+    }
+}

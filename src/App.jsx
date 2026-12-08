@@ -37,13 +37,19 @@ function App() {
     <div className={styles.app}>
       <Header />
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/projetos" element={<Projetos games={games} />} />
-        <Route path="/laje" element={<Laje games={games} />} />
-        <Route path="/estudios" element={<Estudios />} />
-        <Route path="*" element={<h1>Página não encontrada</h1>} />
-      </Routes>
+      <main className={styles.main}>
+        <section className={styles.content}>
+
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/projetos" element={<Projetos games={games} />} />
+            <Route path="/laje" element={<Laje games={games} />} />
+            <Route path="/estudios" element={<Estudios />} />
+            <Route path="*" element={<h1>Página não encontrada</h1>} />
+          </Routes>
+          
+        </section>
+      </main>
 
       <Footer />
     </div>
