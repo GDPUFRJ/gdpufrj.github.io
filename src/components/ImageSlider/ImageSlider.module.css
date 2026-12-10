@@ -1,0 +1,11 @@
+.swiper{
+    max-width: 1000px;
+    align-self: center;
+}
+
+.sliderImage {
+    /* max-width: 750px; */
+    width: 100%;
+    height: auto;
+    border-radius: var(--CARD-border-radius);
+}

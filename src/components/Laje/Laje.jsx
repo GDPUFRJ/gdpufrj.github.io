@@ -1,6 +1,7 @@
 import styles from "./Laje.module.css";
 import lajeLogo from "../../assets/LAJE_logo.svg";
 import GamesList from "../GamesList/GamesList";
+import ImageSlider from "../ImageSlider/ImageSlider";
 
 import lajeGalera from "../../assets/fotosLaje/LAJE_galera.JPG";
 import lajePalestra1 from "../../assets/fotosLaje/LAJE_palestra1.png";
@@ -9,6 +10,36 @@ import lajePalestra3 from "../../assets/fotosLaje/LAJE_palestra3.png";
 import lajeGameJam1 from "../../assets/fotosLaje/LAJE_gamejam1.png";
 import lajeGameJam2 from "../../assets/fotosLaje/LAJE_gamejam2.png";
 import lajeGameJam3 from "../../assets/fotosLaje/LAJE_gamejam3.png";
+
+const lajePalestraGaleria = [
+  {
+    src: lajePalestra1,
+    alt: 'Captura de tela da palestra "O Essencial de Pixel Art para Jogos"'
+  },
+  {
+    src: lajePalestra2,
+    alt: 'Captura de tela da palestra "Prisma Game Lab apresenta: Criação de personagens"'
+  },
+  {
+    src: lajePalestra3,
+    alt: "Mesa redonda no palco da Inovateca na LAJE 2024"
+  }
+]
+
+const lajeGameJamGaleria = [
+  {
+    src: lajeGameJam1,
+    alt: 'Apresentação do jogo "Uma Tarde No Egito" na LAJE 2024'
+  },
+  {
+    src: lajeGameJam2,
+    alt: 'Apresentação do jogo "Caminho das Pedras Místicas" na LAJE 2024'
+  },
+  {
+    src: lajeGameJam3,
+    alt: 'Apresentação do conceito do jogo "Curse Breaker" na LAJE 2024'
+  }
+]
 
 const Laje = ({games}) => {
   return (
@@ -67,20 +98,7 @@ const Laje = ({games}) => {
           </a>{" "}
           para que possam ser vistas mesmo após o fim do evento.
         </p>
-        <div className={styles.etapa_galeria}>
-          <img
-            src={lajePalestra1}
-            alt="Captura de tela da palestra 'O Essencial de Pixel Art para Jogos'"
-          />
-          <img
-            src={lajePalestra2}
-            alt="Captura de tela da palestra 'Prisma Game Lab apresenta: Criação de personagens'"
-          />
-          <img
-            src={lajePalestra3}
-            alt="Mesa redonda no palco da Inovateca na LAJE 2024"
-          />
-        </div>
+        <ImageSlider gallery={lajePalestraGaleria}/>
       </div>
 
       <div className={styles.etapa_section}>
@@ -89,20 +107,7 @@ const Laje = ({games}) => {
               Na segunda etapa são formados diversos grupos entre os participantes da LAJE. Através de um ciclo de planejamento e produção, as equipes irão desenvolver seus próprios jogos em uma Game Jam,
               uma maratona de poucos dias, e apresentar seus projetos em forma de pitch no encerramento da LAJE.
           </p>
-          <div className={styles.etapa_galeria}>
-              <img
-                  src={lajeGameJam1}
-                  alt="Captura de tela da palestra 'O Essencial de Pixel Art para Jogos'"
-              />
-              <img
-                  src={lajeGameJam2}
-                  alt="Captura de tela da palestra 'Prisma Game Lab apresenta: Criação de personagens'"
-              />
-              <img
-                  src={lajeGameJam3}
-                  alt="Mesa redonda no palco da Inovateca na LAJE 2024"
-              />
-          </div>
+          <ImageSlider gallery={lajeGameJamGaleria}/>
       </div>
 
       <div className={styles.games_section}>
