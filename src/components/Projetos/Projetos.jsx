@@ -77,6 +77,19 @@ const Projetos = ({ games }) => {
           </button>
         </div>
 
+        <div className={styles.category_selection_dropdown}>
+          <select>
+            <option onClick={() => selectCategory("Todos")} selected={category === "Todos"}>Todos</option>
+            <option onClick={() => selectCategory("Internos")} selected={category === "Internos"}>Internos</option>
+            <option onClick={() => selectCategory("Periódicos")} selected={category === "Periódicos"}>Periódicos</option>
+            <option onClick={() => selectCategory("Jams")} selected={category === "Jams"}>Jams</option>
+            <option onClick={() => selectCategory("Especiais")} selected={category === "Especiais"}>Especiais</option>
+            <option onClick={() => selectCategory("Externos")} selected={category === "Externos"}>Externos</option>
+            <option onClick={() => selectCategory("Eventos")} selected={category === "Eventos"}>Eventos da GDP</option>
+            <option onClick={() => selectCategory("PS")} selected={category === "PS"}>Processos Seletivos</option>
+          </select>
+        </div>
+
         <p className={styles.explication}>
           {explication}
         </p>
